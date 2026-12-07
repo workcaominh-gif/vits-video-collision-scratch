@@ -4,7 +4,11 @@ A small video transformer (VideoMAE V2 ViT-S, 21.9 M parameters) fine-tuned end 
 
 ## Demo
 
-![Demo: this model's risk on three Nexar clips](media/demo.gif)
+<!-- inline-videos -->
+**Demo video** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/9279be5e-d53f-4f18-8ae9-71e73ec5cd7d
+
 
 [Demo video, mp4](media/demo.mp4). Left: a Nexar clip (10 s). Right: this model's saved risk over time, its warning level (yellow line, 0.201) and danger level (red line, 0.927), the annotator's alert time and the marked collision. Only saved model outputs are drawn (`demo_data/clips.json`); nothing is predicted when you render. Re-render with `python scripts/render_demo.py --out media/demo.mp4`.
 
